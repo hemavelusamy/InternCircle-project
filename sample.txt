@@ -1,0 +1,3 @@
+Python is an easy programming language.
+I am learning Python programming.
+This is my second internship project.
